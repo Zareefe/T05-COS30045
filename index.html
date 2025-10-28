@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>T05: Multi-Chart Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <img src="PowerIcon.png" alt="Power Logo" class="logo">
+      <h1>Television Energy Dashboard</h1>
+    </nav>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <!-- Intro -->
+    <section id="intro">
+      <h1>Exploring TV Energy Consumption and Power Price Trends</h1>
+      <p>
+        This dashboard presents insights into how different television technologies vary in
+        energy efficiency and how Australian electricity spot prices have changed over time.
+        The charts highlight patterns in power use, star ratings, and market trends,
+        helping retail buyers and consumers make more informed choices.
+      </p>
+    </section>
+
+    <!-- Scatter Plot -->
+    <section class="chart-section">
+      <h2>1. Scatter Plot — Energy Consumption vs Star Rating</h2>
+      <p>Shows relationship between energy consumption (kWh/year) and energy efficiency rating for all TV models.</p>
+      <div id="scatter-chart" class="chart-container"></div>
+      <p class="chart-caption">
+        Each point represents a TV model. Higher star ratings generally correspond with
+        lower energy use, but there are some exceptions depending on size and technology.
+      </p>
+    </section>
+
+    <!-- Donut Chart -->
+    <section class="chart-section">
+      <h2>2. Donut Chart — Energy Consumption by Screen Technology</h2>
+      <p>Visualises the proportion of total energy use by screen technology across all TVs.</p>
+      <div id="donut-chart" class="chart-container"></div>
+      <p class="chart-caption">
+        This chart shows the share of total TV energy use by screen technology.
+        OLED models consume a larger portion of overall energy compared with LCD and LED.
+      </p>
+    </section>
+
+    <!-- Bar Chart -->
+    <section class="chart-section">
+      <h2>3. Bar Chart — 55-inch TVs by Screen Technology</h2>
+      <p>Compares average energy consumption for 55-inch models only.</p>
+      <div id="bar-chart" class="chart-container"></div>
+      <p class="chart-caption">
+        Shows the average annual energy consumption of 55-inch TVs by screen type.
+        OLED screens use the most energy, while LCD models remain slightly more efficient.
+      </p>
+    </section>
+
+    <!-- Line Chart -->
+    <section class="chart-section">
+      <h2>4. Line Chart — Spot Power Prices (1998–2024)</h2>
+      <p>Shows trends in average electricity spot prices across Australian states.</p>
+      <div id="line-chart" class="chart-container"></div>
+      <p class="chart-caption">
+        Historical electricity spot prices from 1998–2024 show significant regional variation.
+        Prices spiked notably around 2016–2018 and again after 2021, reflecting market volatility.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Muhd Zareefe | Built with D3.js | GenAI-assisted design and explanations</p>
+  </footer>
+
+  <!-- Chart scripts -->
+  <script src="js/scatter.js"></script>
+  <script src="js/donut.js"></script>
+  <script src="js/bar.js"></script>
+  <script src="js/line.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+/* ---------- Base ---------- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fafafa;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ---------- Header ---------- */
+header {
+  background: #004aad;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  margin: 0.5rem 0 0;
+}
+
+.logo {
+  height: 40px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+/* ---------- Main Content ---------- */
+main {
+  padding: 1rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Intro */
+#intro {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+#intro h1 {
+  color: #000000;
+  margin-bottom: 0.8rem;
+}
+
+/* ---------- Chart Sections ---------- */
+.chart-section {
+  background: white;
+  margin: 1.5rem 0;
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+.chart-section h2 {
+  color: #004aad;
+  margin-top: 0;
+}
+
+.chart-container {
+  width: 100%;
+  max-width: 700px;
+  margin: 1.5rem auto;
+  text-align: center;
+}
+
+.chart-container svg {
+  display: block;
+  margin: 0 auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Donut labels */
+#donut-chart text {
+  font-family: Arial, sans-serif;
+  font-weight: 600;
+  fill: #222;
+}
+
+/* Chart Captions */
+.chart-caption {
+  max-width: 600px;
+  margin: 10px auto 30px;
+  font-size: 0.9rem;
+  text-align: center;
+  color: #555;
+}
+
+/* Gridlines for Line Chart */
+.grid line {
+  stroke: #ccc;
+  stroke-opacity: 0.3;
+}
+
+.grid path {
+  stroke-width: 0;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  background: #f2f2f2;
+  padding: 1rem;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #333;
+}
